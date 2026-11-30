@@ -58,6 +58,16 @@
   image: yingyi.jpeg
   year: [2025, 2026]
 
+- first_name: Arden
+  last_name: Hegele
+  affiliation: English & Comparative Literature
+  university: Columbia University
+  active: true
+  title: Research Fellow
+  link: https://icls.columbia.edu/icls-people/arden-hegele/
+  image: hegele.jpg
+  year: [2026]
+
 
 - first_name: Julia Meghan
   last_name: Walton
