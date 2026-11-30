@@ -38,6 +38,16 @@
   image: fratto.jpg
   year: [2025, 2026]
 
+- first_name: Rishi
+  last_name: Goyal
+  affiliation: Emergency Medicine & Medical Humanities
+  university: Columbia University
+  active: true
+  title: Faculty Associate
+  link: https://icls.columbia.edu/icls-people/rishi-k-goyal/
+  image: goyal.jpg
+  year: [2026]
+
 - first_name: Moacir
   last_name: P. de Sá Pereira
   affiliation: Columbia University Libraries
