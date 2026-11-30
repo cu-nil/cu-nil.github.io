@@ -44,18 +44,6 @@ permalink: /team/
           </small>
         </div>
 
-          <!-- Years active -->
-          {% if member.year %}
-            {% assign start_year = member.year | first %}
-            {% assign end_year   = member.year | last %}
-            <small class="text-gray-500 text-left block leading-tight">
-              {% if start_year == end_year %}
-                {{ start_year }}
-              {% else %}
-                {{ start_year }}–{{ end_year }}
-              {% endif %}
-            </small>
-          {% endif %}
 
           <!-- Affiliation / University -->
           <small class="text-gray-600 text-left block leading-tight">
@@ -109,18 +97,6 @@ permalink: /team/
 
           </div>
 
-          <!-- Years Active -->
-          {% if member.year %}
-            {% assign start_year = member.year | first %}
-            {% assign end_year   = member.year | last %}
-            <span class="text-gray-500 sm:ml-auto">
-              {% if start_year == end_year %}
-                {{ start_year }}
-              {% else %}
-                {{ start_year }}–{{ end_year }}
-              {% endif %}
-            </span>
-          {% endif %}
 
         </li>
       {% endfor %}
