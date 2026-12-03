@@ -65,7 +65,9 @@ permalink: /team/
 
 <!-- ALUMNI SECTION -->
 {% if alum_members and alum_members.size > 0 %}
+  <div class="mt-12 lg:mt-20">
   {% include section-break.html section='Alums' subsection='Past members of the lab.' %}
+  </div>
 
   {% assign sorted_alums = alum_members | sort: "last_name" %}
 
