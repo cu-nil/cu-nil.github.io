@@ -1,6 +1,6 @@
 ---
 highlight: true
-title: "Vice City Bangla: Patching and Play in the Early 2000s of India"
+title: "Vice City Bangla: Nostalgia for Infrastructure"
 date: 2026-08-01
 image: vcb.jpeg
 image-alt: "A heatmap matrix of terms."
