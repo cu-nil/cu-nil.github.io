@@ -2,7 +2,8 @@
 # One entry per work, newest first. `cite` is the full citation in Markdown (Chicago style).
 # Entries with `card:` also appear as a memo-style card at the top
 # (stamp: one short word or two above the thumbnail; venue: shown under the title)
-# (pdf + thumb give a first-page thumbnail; without them the card is typeset).
+# (thumb gives a first-page thumbnail, without it the card is typeset; the card links to
+# pdf, a local file, or else to url, the publisher's page).
 # Only published or accepted work goes here: nothing under review.
 
 - year: 2027
@@ -15,6 +16,17 @@
     pdf: /assets/publications/fast-fiction-chr2027-DRAFT.pdf
     thumb: fast-fiction-chr2027.png
     note: "Draft"
+
+- year: 2026
+  cite: 'Korotkov, Georgii. "Publicat: An Open-Source Framework for Comparative Periodical Metadata." *Computational Humanities Research*, published online December 17, 2026. https://doi.org/10.1017/chr.2026.10056.'
+  card:
+    stamp: "Article"
+    venue: "Computational Humanities Research"
+    title: "Publicat: An Open-Source Framework for Comparative Periodical Metadata"
+    authors: "Georgii Korotkov"
+    url: https://doi.org/10.1017/chr.2026.10056
+    thumb: publicat-chr2026.png
+    note: "Open Access"
 
 - year: 2026
   cite: 'Tenen, Dennis Yi. "Agency as Metaphor." *Harvard Review of Philosophy*, forthcoming.'

@@ -11,10 +11,12 @@
   <ul class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6 lg:gap-10">
     {% for p in cards %}
       {% assign c = p.card %}
+      {%- comment -%} a card links to its local PDF, or else to the publisher's page (url). {%- endcomment -%}
+      {% assign href = c.pdf | default: c.url %}
       {%- comment -%} subgrid: each card spans 3 shared rows (label, thumbnail, caption),
         so labels of different lengths take equal height and the thumbnails line up. {%- endcomment -%}
       <li class="row-span-3 grid grid-rows-subgrid gap-y-2">
-        {% if c.pdf %}<a href="{{ c.pdf }}" class="group row-span-3 grid grid-rows-subgrid gap-y-2">{% else %}<div class="row-span-3 grid grid-rows-subgrid gap-y-2">{% endif %}
+        {% if href %}<a href="{{ href }}" class="group row-span-3 grid grid-rows-subgrid gap-y-2">{% else %}<div class="row-span-3 grid grid-rows-subgrid gap-y-2">{% endif %}
           <div class="self-end font-mono text-xs uppercase tracking-widest text-gray-600 border-b border-gray-400 pb-1">
             {{ c.venue }} · {{ c.stamp }}
           </div>
@@ -29,14 +31,14 @@
             </div>
           {% endif %}
           <div>
-            <div class="font-ibmsans font-bold text-sm leading-snug{% if c.pdf %} group-hover:text-sky-700{% endif %}">
+            <div class="font-ibmsans font-bold text-sm leading-snug{% if href %} group-hover:text-sky-700{% endif %}">
               {{ c.title }}
             </div>
             <div class="font-mono text-xs text-gray-600 mt-1">
               {{ p.year }}{% if c.pdf %} · PDF{% endif %}{% if c.note %} · {{ c.note }}{% endif %}
             </div>
           </div>
-        {% if c.pdf %}</a>{% else %}</div>{% endif %}
+        {% if href %}</a>{% else %}</div>{% endif %}
       </li>
     {% endfor %}
   </ul>
